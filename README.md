@@ -1,4 +1,4 @@
-<h1 align="center">Halo semuanya, gw Kevin</h1>
+<h1 align="center">Halo, saya Kevin</h1>
 <h3 align="center">Masih pemula. Belajar dalam diam, muncul saat waktunya tiba.</h3>
 
 - 🔭 Saat ini sedang mengerjakan **sesuatu yang kecil di balik layar**
