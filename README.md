@@ -4,9 +4,8 @@
 - 🔭 Saat ini sedang mengerjakan **sesuatu yang kecil di balik layar**
 - 👯 Terbuka untuk kolaborasi di **eksperimen santai sesama pemula**
 - 🤝 Sedang mencari bantuan untuk **memahami kenapa kodenya error**
-- 🌱 Saat ini sedang belajar **dasar-dasar pemrograman, satu baris kode dalam diam**
+- 🌱 Saat ini sedang belajar **dasar-dasar pemrograman, satu baris**
 - 💬 Tanya saya tentang **belum ada—masih menyimak dan belajar**
-- ⚡ Fakta unik: **Baru belajar ngetik "Hello World", tapi gayanya udah kayak lagi retas sistem.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
