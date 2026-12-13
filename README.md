@@ -5,7 +5,6 @@
 - 👯 Terbuka untuk kolaborasi di **eksperimen santai sesama pemula**
 - 🤝 Sedang mencari bantuan untuk **memahami kenapa kodenya error**
 - 🌱 Saat ini sedang belajar **dasar-dasar pemrograman, satu baris**
-- 💬 Tanya saya tentang **belum ada—masih menyimak dan belajar**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
