@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Software-Joy&label=PENGELANA&color=7f1d1d&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/CLASS-PEMULA_MISTERIUS-14090c?style=for-the-badge&labelColor=7f1d1d" alt="Class" />
+  <img src="https://img.shields.io/badge/CLASS-PEMULA DESA-14090c?style=for-the-badge&labelColor=7f1d1d" alt="Class" />
   <a href="https://instagram.com/kvinsryrmdhn" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Instagram-@kvinsryrmdhn-991b1b?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
